@@ -10,6 +10,8 @@ import traceback
 from botocore.exceptions import ClientError
 
 
+import utils.transport
+import utils.session
 def get_secret(secret_name, region_name):
     ''' Reads the secret from the secret manager '''
     # Create a Secrets Manager client
